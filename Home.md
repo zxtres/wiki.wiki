@@ -9,3 +9,8 @@
 The ZXTres software/OS itself is freely downloadable, and anyone is welcome to contribute to its development. In fact ZXTres relies on the contributions of many developers for the various systems (known as 'cores') it replicates.
 
 The ZXTres project is currently under active development, with new cores, features, and bug-fixes appearing on a regular basis.
+
+
+## Technical Details
+
+ZXTres is a port of the well-known [ZXUno project](https://zxuno.speccy.org/) to a larger field-programmable gate array. ZXTres provides modern video output through DisplayPort, VGA and analog audio. It's based on the QMTECH Xilinx Board. Here are some improvements over the ZXUno, ZXDos or ZXDos+ boards:
