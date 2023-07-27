@@ -10,7 +10,7 @@ The ZXTres software/OS itself is freely downloadable, and anyone is welcome to c
 
 The ZXTres project is currently under active development, with new cores, features, and bug-fixes appearing on a regular basis.
 
-
+![](https://github.com/zxtres/Wiki_ZXTres/blob/main/pictures/zxtres_pic1.jpg)
 
 ## Technical Details
 
