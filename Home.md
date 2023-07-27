@@ -18,4 +18,4 @@ The ZXTres project is currently under active development, with new cores, featur
 
 ## Technical Details
 
-ZXTres is a port of the well-known [ZXUno project](https://zxuno.speccy.org/) to a larger field-programmable gate array. ZXTres provides modern video output through DisplayPort, VGA and analog audio (through I2S or DeltaSigma DAC selection). It's based on the QMTECH Artix7 Xilinx Board. Here are some improvements over the ZXUno, ZXDos or ZXDos+ boards:
+ZXTres is a port of the well-known [ZXUno project](https://zxuno.speccy.org/) to a larger field-programmable gate array. ZXTres provides modern video output through DisplayPort, VGA and analog audio (I2S or DeltaSigma DAC selection). It's based on the QMTECH Artix7 Xilinx Board. Here are some improvements over the ZXUno, ZXDos or ZXDos+ boards:
