@@ -53,6 +53,9 @@ To save the "FLASH-ZX3.bin" file in the SPI flash of the Artix7a100t ("bscan_spi
 
 ```openocd -f altera-usb-blaster.cfg -f xilinx-xc7.cfg -f jtagspi.cfg -c "init; pld load 0 bscan_spi_xc7a100t.bit; jtagspi_program FLASH-ZX3.bin 0x00000; fpga_program; shutdown"```
 
+Note: If you use FT2232H or FT232H programmer replace in the command line "altera-usb-blaster.cfg" with "FT2232H_FT232H.cfg".
+
+
 ## Use OpenFPGALoader program
 
 Be sure you follow the previous steps explained in this [page](https://github.com/zxtres/Wiki_ZXTres/wiki/Previous-steps-to-recognize-the-USB-JTAG-programmers)
