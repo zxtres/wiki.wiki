@@ -1,4 +1,4 @@
-# Connections for FT2232H
+# FT2232H JTAG Connections
 
 Here you have the JTAG connections of the FT2232H board to program the board. Note: It is not necessary connect the VCC connector. Do not forget to connect the GND to the board
 
@@ -16,7 +16,7 @@ If you apply the MOD of the EPROM, you will have an USB-UART converter in the Se
 
 ![alt text](https://github.com/benitoss/ColorLight_FPGA_boards/blob/main/images/ft2323h_3.jpg)
 
-# Connections for FT232H
+# FT232H JTAG Connections
 
 Note: Do not forget to connect the GND to the board
 
@@ -29,7 +29,7 @@ Note: Do not forget to connect the GND to the board
 - ADBUS2 --> TDO
 - ADBUS3 --> TMS
 
-# Connections for USB-Blaster
+# USB-Blaster JTAG Connections
 
 The USB-Blaster connector is shown here
 
