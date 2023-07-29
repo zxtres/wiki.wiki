@@ -51,9 +51,9 @@ By default, users have no access to converters. A rule file ([99-openfpgaloader.
 
 ```sudo cp 99-openfpgaloader.rules /etc/udev/rules.d/```
 
-``` udevadm control --reload-rules && sudo udevadm trigger # force udev to take new rule```
+```udevadm control --reload-rules && sudo udevadm trigger # force udev to take new rule```
 
-``` usermod -a $USER -G plugdev # add user to plugdev group```
+```usermod -a $USER -G plugdev # add user to plugdev group```
 
 After that you need to unplug and replug your device.
 
