@@ -43,18 +43,23 @@ And you will see the original state with the device name without nothing in pare
 In this way you can use the FT2232H JTAG programmer with any board  
 The way to install the driver is equivalent for FT232H or USB-Blaster programmers
 
-You can see how to connect the programmers in this [page](https://github.com/zxtres/Wiki_ZXTres/wiki/JTAG-Conections-for-FPGA-Programmers) 
+## Connect the cable from JTAG programmer to the JTAG board
+
+You can see how to connect the JTAG programmers in this [page](https://github.com/zxtres/Wiki_ZXTres/wiki/JTAG-Conections-for-FPGA-Programmers) 
 
 ## Use OpenOCD program
 
 ### Windows 
 
-Download version [OpenOCD_0.10.0-11-20190118](https://github.com/ilg-archived/openocd/releases/download/v0.10.0-11-20190118/gnu-mcu-eclipse-openocd-0.10.0-11-20190118-1134-win32.zip). 
+Download version [OpenOCD_0.10.0-11-20190118](https://github.com/ilg-archived/openocd/releases/download/v0.10.0-11-20190118/gnu-mcu-eclipse-openocd-0.10.0-11-20190118-1134-win32.zip). Install and go to the folder bin.
+
 
 ### Linux
 
 
 ### Common in windows and Linux
+
+Important: Download all necessary files [here](https://github.com/zxtres/Wiki_ZXTres/tree/main/Files/OpenOCD_0.10.0-11) to the bin folder.
 
 To program the "recover-zx3.bit" bit file with USB-Blaster programmer you need to use the next command line:
 
@@ -62,7 +67,7 @@ To program the "recover-zx3.bit" bit file with USB-Blaster programmer you need t
 
 ```openocd -f altera-usb-blaster.cfg -f xilinx-xc7.cfg -c "init; pld load 0 recover-zx3.bit; shutdown"```
 
-Note: Download all necessary files [here](https://github.com/zxtres/Wiki_ZXTres/tree/main/Files/OpenOCD_0.10.0-11)
+
 
 To save the "FLASH-ZX3.bin" file in the SPI flash of the Artix7a100, use this command line:
 
