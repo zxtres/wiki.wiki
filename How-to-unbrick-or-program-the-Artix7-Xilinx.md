@@ -35,7 +35,7 @@ Download version [OpenOCD_0.10.0-11-20190118](https://github.com/ilg-archived/op
 
 ### Linux
 
-Install version OpenOCD_0.10.0-11-20190118 from [here](https://github.com/ilg-archived/openocd/releases/tag/v0.10.0-11-20190118)
+Install version OpenOCD_0.10.0-11-20190118 from [here](https://github.com/ilg-archived/openocd/releases/tag/v0.10.0-11-20190118) and go to bin folder.
 
 ### Common in windows and Linux
 
