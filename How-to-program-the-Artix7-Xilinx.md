@@ -23,9 +23,10 @@ And here you have the other possible configurations for the FT232H board, as a S
 
 Download the last version [here](https://gnutoolchains.com/arm-eabi/openocd/)
 
-To program a bit file you need to use the next command line:
+For version OpenOCD_0.10.0-5-20171110-1117 to program a bit file you need to use the next command line:
 
 openocd -f altera-usb-blaster.cfg -f xilinx-xc7.cfg -c "init; pld load 0 tld_test_placa_a100t.bit; shutdown"
+
 
 
 ### Linux
