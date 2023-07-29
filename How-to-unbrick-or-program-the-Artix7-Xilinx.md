@@ -45,6 +45,15 @@ And you will see the original state with the device name without nothing in pare
 In this way you can use the FT2232H JTAG programmer with any board  
 The way to install the driver is equivalent for FT232H or USB-Blaster programmers
 
+## Linux: How to install new UDEV Rules
+
+By default, users have no access to converters. A rule file ([99-openfpgaloader.rules](https://github.com/trabucayre/openFPGALoader/blob/master/99-openfpgaloader.rules)) for udev is provided in OpenFPGALoader repository. These rules set access right and group (plugdev) when a converter is plugged.
+
+```sudo cp 99-openfpgaloader.rules /etc/udev/rules.d/
+sudo udevadm control --reload-rules && sudo udevadm trigger # force udev to take new rule
+sudo usermod -a $USER -G plugdev # add user to plugdev group```
+
+After that you need to unplug and replug your device.
 
 ## Use OpenOCD program
 
