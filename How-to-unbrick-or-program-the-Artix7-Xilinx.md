@@ -30,6 +30,8 @@ Please go to this [page](https://github.com/zxtres/Wiki_ZXTres/wiki/Previous-ste
 
 ## Use OpenOCD program
 
+Be sure you follow the previous steps explained in this [page](https://github.com/zxtres/Wiki_ZXTres/wiki/Previous-steps-to-recognize-the-USB-JTAG-programmers)
+
 ### Windows 
 
 Download version [OpenOCD_0.10.0-11-20190118](https://github.com/ilg-archived/openocd/releases/download/v0.10.0-11-20190118/gnu-mcu-eclipse-openocd-0.10.0-11-20190118-1134-win32.zip). Install and go to the bin folder.
@@ -52,6 +54,8 @@ To save the "FLASH-ZX3.bin" file in the SPI flash of the Artix7a100t ("bscan_spi
 ```openocd -f altera-usb-blaster.cfg -f xilinx-xc7.cfg -f jtagspi.cfg -c "init; pld load 0 bscan_spi_xc7a100t.bit; jtagspi_program FLASH-ZX3.bin 0x00000; fpga_program; shutdown"```
 
 ## Use OpenFPGALoader program
+
+Be sure you follow the previous steps explained in this [page](https://github.com/zxtres/Wiki_ZXTres/wiki/Previous-steps-to-recognize-the-USB-JTAG-programmers)
 
 ### Windows users
 
