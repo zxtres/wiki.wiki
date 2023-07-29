@@ -39,7 +39,7 @@ Download version [OpenOCD_0.10.0-11-20190118](https://github.com/ilg-archived/op
 
 Install version OpenOCD_0.10.0-11-20190118 from [here](https://github.com/ilg-archived/openocd/releases/tag/v0.10.0-11-20190118) and go to bin folder.
 
-### Common in windows and Linux
+### Common in Windows and Linux
 
 Important: Download all necessary files [here](https://github.com/zxtres/Wiki_ZXTres/tree/main/Files/OpenOCD_0.10.0-11) and copy to the bin folder.
 
@@ -56,6 +56,12 @@ To save the "FLASH-ZX3.bin" file in the SPI flash of the Artix7a100t ("bscan_spi
 ### Windows users
 
 Download the binary file of the version 0.10 already compiled [here] (https://github.com/zxtres/Wiki_ZXTres/raw/main/Files/OpenFPGALoader_0.10.0.zip)
+
+### Linux users
+
+Install OpenFPGALoader program form [here](https://github.com/trabucayre/openFPGALoader)
+
+### Common in Windows and Linux
 
 To program the "recovery-zx3.bit" bit file with USB-Blaster programmer you need to use the next command line:
 
