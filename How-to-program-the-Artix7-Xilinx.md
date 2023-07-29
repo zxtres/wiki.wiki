@@ -50,7 +50,7 @@ The way to install the driver is equivalent for FT232H or USB-Blaster programmer
 
 ### Windows 
 
-Download version [OpenOCD_0.10.0-11-20190118](https://github.com/ilg-archived/openocd/releases/download/v0.10.0-11-20190118/gnu-mcu-eclipse-openocd-0.10.0-11-20190118-1134-win32.zip). Install and go to the folder bin.
+Download version [OpenOCD_0.10.0-11-20190118](https://github.com/ilg-archived/openocd/releases/download/v0.10.0-11-20190118/gnu-mcu-eclipse-openocd-0.10.0-11-20190118-1134-win32.zip). Install and go to the bin folder.
 
 
 ### Linux
@@ -60,13 +60,9 @@ Download version [OpenOCD_0.10.0-11-20190118](https://github.com/ilg-archived/op
 
 Important: Download all necessary files [here](https://github.com/zxtres/Wiki_ZXTres/tree/main/Files/OpenOCD_0.10.0-11) and copy to the bin folder.
 
-To program the "recovery-zx3.bit" bit file with USB-Blaster programmer you need to use the next command line:
-
-(run in \bin directory)
+To program the "recovery-zx3.bit" bit file with USB-Blaster programmer you need to use the next command line (run in \bin folder):
 
 ```openocd -f altera-usb-blaster.cfg -f xilinx-xc7.cfg -c "init; pld load 0 recovery-zx3.bit; shutdown"```
-
-
 
 To save the "FLASH-ZX3.bin" file in the SPI flash of the Artix7a100t ("bscan_spi_xc7a100t.bit" is for A100 for other models select your FPGA version), use this command line:
 
