@@ -64,7 +64,7 @@ To program the "recover-zx3.bit" bit file with USB-Blaster programmer you need t
 
 (run in \bin directory)
 
-```openocd -f altera-usb-blaster.cfg -f xilinx-xc7.cfg -c "init; pld load 0 recover-zx3.bit; shutdown"```
+```openocd -f altera-usb-blaster.cfg -f xilinx-xc7.cfg -c "init; pld load 0 recovery-zx3.bit; shutdown"```
 
 
 
