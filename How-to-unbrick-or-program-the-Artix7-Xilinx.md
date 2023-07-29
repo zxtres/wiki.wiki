@@ -21,6 +21,11 @@ And here you have the other possible configurations for the FT232H board, as a S
 
 You can see how to connect the JTAG programmers in this [page](https://github.com/zxtres/Wiki_ZXTres/wiki/JTAG-Conections-for-FPGA-Programmers) 
 
+
+## Previous steps to recognize the JTAG USB programmers
+
+Please go to this [page](https://github.com/zxtres/Wiki_ZXTres/wiki/Previous-steps-to-recognize-the-USB-JTAG-programmers)
+
 ## Use OpenOCD program
 
 ### Windows 
