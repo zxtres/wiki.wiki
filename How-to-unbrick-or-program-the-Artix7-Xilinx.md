@@ -32,12 +32,12 @@ Please go to this [page](https://github.com/zxtres/Wiki_ZXTres/wiki/Previous-ste
 
 Be sure you follow the previous steps explained in this [page](https://github.com/zxtres/Wiki_ZXTres/wiki/Previous-steps-to-recognize-the-USB-JTAG-programmers)
 
-### Windows 
+### Windows Users
 
 Download version [OpenOCD_0.10.0-11-20190118](https://github.com/ilg-archived/openocd/releases/download/v0.10.0-11-20190118/gnu-mcu-eclipse-openocd-0.10.0-11-20190118-1134-win32.zip). Install and go to the bin folder.
 
 
-### Linux
+### Linux Users
 
 Install version OpenOCD_0.10.0-11-20190118 from [here](https://github.com/ilg-archived/openocd/releases/tag/v0.10.0-11-20190118) and go to bin folder.
 
