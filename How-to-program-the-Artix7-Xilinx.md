@@ -1,9 +1,9 @@
-### Install the OpenOCD program
+## Install the OpenOCD program
 
-## Windows 
+### Windows 
 
 Download the last version [here](https://gnutoolchains.com/arm-eabi/openocd/)
 
 
-## Linux
+### Linux
 
