@@ -17,7 +17,9 @@ The mod is based in change the content of its EPROM , here you have the instruct
 if you acquire the FT232H the mod to convert in Digilent HS2 Cable compatible with Vivado is --> https://github.com/erd0spy/ft232h_to_digilent_fpga_programmer
 And here you have the other possible configurations for the FT232H board, as a STM1 for example --> https://github.com/vanbwodonk/ft2232hl-jtag-clone/tree/main/eeprom_binary
 
-**How to install and change the LibUSbK driver (Alternative Method to Zadig. It allows recover the driver easily)**
+
+
+## Windows :How to install and change the LibUSbK driver (It allows recover the driver easily)
 
 I use the utility USB Driver Tool, you can download from https://visualgdb.com/UsbDriverTool/  The last version is here --> https://sysprogs.com/getfile/1372/UsbDriverTool-2.1.exe
 In case you use the FT2232H JTAG programmer, you will see the "USB Serial Converter A" with VID 0403 and VPI 6010. With FT232H is similar and with USB-Blaster you will see "Altera USB Blaster"
