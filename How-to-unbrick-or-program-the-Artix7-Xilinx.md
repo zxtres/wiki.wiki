@@ -50,7 +50,9 @@ The way to install the driver is equivalent for FT232H or USB-Blaster programmer
 By default, users have no access to converters. A rule file ([99-openfpgaloader.rules](https://github.com/trabucayre/openFPGALoader/blob/master/99-openfpgaloader.rules)) for udev is provided in OpenFPGALoader repository. These rules set access right and group (plugdev) when a converter is plugged.
 
 ```sudo cp 99-openfpgaloader.rules /etc/udev/rules.d/```
+
 ``` udevadm control --reload-rules && sudo udevadm trigger # force udev to take new rule```
+
 ``` usermod -a $USER -G plugdev # add user to plugdev group```
 
 After that you need to unplug and replug your device.
