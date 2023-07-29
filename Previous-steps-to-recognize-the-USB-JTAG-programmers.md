@@ -9,7 +9,7 @@ So, You have to press right mouse button over it and select " Install Libusb-Win
 
 ![alt text](https://github.com/benitoss/ColorLight_FPGA_boards/blob/main/images/USB_Driver_Tool_2.jpg)
 
-You will see in the line of "USB Srial Converter A"  in parenthesis Libusb-WinUSB. Now, You have the drivers already installed
+You will see in the line of "USB Serial Converter A"  in parenthesis Libusb-WinUSB. Now, You have the drivers already installed
 
 ![alt text](https://github.com/benitoss/ColorLight_FPGA_boards/blob/main/images/USB_Driver_Tool_3.jpg)
 
