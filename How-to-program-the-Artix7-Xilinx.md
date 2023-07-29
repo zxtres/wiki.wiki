@@ -22,17 +22,17 @@ And here you have the other possible configurations for the FT232H board, as a S
 ### Windows 
 
 Download version [OpenOCD_0.10.0-11-20190118](https://github.com/ilg-archived/openocd/releases/download/v0.10.0-11-20190118/gnu-mcu-eclipse-openocd-0.10.0-11-20190118-1134-win32.zip). 
-To program the "tld_test_placa_a100t.bit" bit file with USB-Blaster programmer you need to use the next command line:
+To program the "recover-zx3.bit" bit file with USB-Blaster programmer you need to use the next command line:
 
 (run in \bin directory)
 
-```openocd -f altera-usb-blaster.cfg -f xilinx-xc7.cfg -c "init; pld load 0 tld_test_placa_a100t.bit; shutdown"```
+```openocd -f altera-usb-blaster.cfg -f xilinx-xc7.cfg -c "init; pld load 0 recover-zx3.bit; shutdown"```
 
 Note: Download all necessary files [here](https://github.com/zxtres/Wiki_ZXTres/tree/main/Files/OpenOCD_0.10.0-11)
 
-To Save the "tld_test_placa_a100t.bin" file in the SPI flash of the Artix7a100, use this command line:
+To save the "FLASH-ZX3.bin" file in the SPI flash of the Artix7a100, use this command line:
 
-```openocd -f altera-usb-blaster.cfg -f xilinx-xc7.cfg -f jtagspi.cfg -c "init; pld load 0 bscan_spi_xc7a100t.bit; jtagspi_program tld_test_placa_a100t.bin 0x00000; fpga_program; shutdown"```
+```openocd -f altera-usb-blaster.cfg -f xilinx-xc7.cfg -f jtagspi.cfg -c "init; pld load 0 bscan_spi_xc7a100t.bit; jtagspi_program FLASH-ZX3.bin 0x00000; fpga_program; shutdown"```
 
 
 
