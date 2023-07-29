@@ -43,7 +43,7 @@ And you will see the original state with the device name without nothing in pare
 In this way you can use the FT2232H JTAG programmer with any board  
 The way to install the driver is equivalent for FT232H or USB-Blaster programmers
 
-You can see how to connect the programmers in this [page]() 
+You can see how to connect the programmers in this [page](https://github.com/zxtres/Wiki_ZXTres/wiki/JTAG-Conections-for-FPGA-Programmers) 
 
 ## Use OpenOCD program
 
