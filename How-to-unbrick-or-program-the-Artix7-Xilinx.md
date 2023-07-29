@@ -55,4 +55,8 @@ To save the "FLASH-ZX3.bin" file in the SPI flash of the Artix7a100t ("bscan_spi
 
 ### Windows users
 
-Download the binary file of the version 0.10 already compiled [here] ()
+Download the binary file of the version 0.10 already compiled [here] (https://github.com/zxtres/Wiki_ZXTres/raw/main/Files/OpenFPGALoader_0.10.0.zip)
+
+To program the "recovery-zx3.bit" bit file with USB-Blaster programmer you need to use the next command line:
+
+```openFPGALoader.exe -c usb-blaster recovery-zx3.bit```
