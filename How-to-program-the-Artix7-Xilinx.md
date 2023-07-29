@@ -60,7 +60,7 @@ Download version [OpenOCD_0.10.0-11-20190118](https://github.com/ilg-archived/op
 
 Important: Download all necessary files [here](https://github.com/zxtres/Wiki_ZXTres/tree/main/Files/OpenOCD_0.10.0-11) and copy to the bin folder.
 
-To program the "recover-zx3.bit" bit file with USB-Blaster programmer you need to use the next command line:
+To program the "recovery-zx3.bit" bit file with USB-Blaster programmer you need to use the next command line:
 
 (run in \bin directory)
 
