@@ -70,3 +70,7 @@ Install OpenFPGALoader program form [here](https://github.com/trabucayre/openFPG
 To program the "recovery-zx3.bit" bit file with USB-Blaster programmer you need to use the next command line:
 
 ```openFPGALoader.exe -c usb-blaster recovery-zx3.bit```
+
+To program the "recovery-zx3.bit" bit file with FT232 programmer you need to use the next command line:
+
+```openFPGALoader.exe -c ft232 recovery-zx3.bit```
