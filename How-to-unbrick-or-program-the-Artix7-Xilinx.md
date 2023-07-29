@@ -36,6 +36,7 @@ Be sure you follow the previous steps explained in this [page](https://github.co
 
 Download version [OpenOCD_0.10.0-11-20190118](https://github.com/ilg-archived/openocd/releases/download/v0.10.0-11-20190118/gnu-mcu-eclipse-openocd-0.10.0-11-20190118-1134-win32.zip). Install and go to the bin folder.
 
+Download version (openocd-v0.12.0)[https://github.com/openocd-org/openocd/releases/download/v0.12.0/openocd-v0.12.0-i686-w64-mingw32.tar.gz]. Install and go to the bin folder.
 
 ### Linux Users
 
