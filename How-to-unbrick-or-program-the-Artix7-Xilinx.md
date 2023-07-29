@@ -24,6 +24,8 @@ You can see how to connect the JTAG programmers in this [page](https://github.co
 
 ## Previous steps to recognize the JTAG USB programmers
 
+This step is mandatory for the programmers to be recognized by the OS (Linux or Windows)
+ 
 Please go to this [page](https://github.com/zxtres/Wiki_ZXTres/wiki/Previous-steps-to-recognize-the-USB-JTAG-programmers)
 
 ## Use OpenOCD program
