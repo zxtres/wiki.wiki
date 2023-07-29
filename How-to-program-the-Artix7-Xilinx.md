@@ -25,7 +25,9 @@ Download the last version [here](https://gnutoolchains.com/arm-eabi/openocd/)
 
 For version [OpenOCD_0.10.0-5-20171110-1117](https://github.com/ilg-archived/openocd/releases/download/v0.10.0-5-20171110/gnu-mcu-eclipse-openocd-0.10.0-5-20171110-1117-win64-setup.exe) to program a bit file with USB-Blaster programmer you need to use the next command line:
 The files "altera-usb-blaster.cfg" and "xilinx-xc7.cfg" are  [here](https://github.com/zxtres/Wiki_ZXTres/tree/main/Files/OpenOCD_0.10.0-5)
+
 (run in \bin directory)
+
 openocd -f altera-usb-blaster.cfg -f xilinx-xc7.cfg -c "init; pld load 0 tld_test_placa_a100t.bit; shutdown"
 
 
