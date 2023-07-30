@@ -1,4 +1,4 @@
-# Welcome to the Wiki ZXTres wiki!
+# Welcome to the ZXTres wiki!
 
 ## What is it?
 
