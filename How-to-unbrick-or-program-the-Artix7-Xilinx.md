@@ -61,7 +61,7 @@ Be sure you follow the previous steps explained in this [page](https://github.co
 
 ### Windows users
 
-Download the binary file of the version 0.10 already compiled [here] (https://github.com/zxtres/Wiki_ZXTres/raw/main/Files/OpenFPGALoader_0.10.0.zip)
+Download the binary file of the version 0.10 already compiled [here](https://github.com/zxtres/Wiki_ZXTres/raw/main/Files/OpenFPGALoader_0.10.0.zip)
 
 ### Linux users
 
