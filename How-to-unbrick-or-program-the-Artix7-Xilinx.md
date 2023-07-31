@@ -48,7 +48,7 @@ To program the "recovery.bit" bit file with **USB-Blaster programmer** you need 
 
 ```openocd -f altera-usb-blaster.cfg -f xilinx-xc7.cfg -c "init; pld load 0 recovery.bit; shutdown"```
 
-**Important Note:** The next option is not working because the ZXTRess's SPI Flash uses 4-byte addresses commands and OpenOCD only handles SPI Flash with 3-byte addresses commands.
+**Important Note:** The next option is not working because the SPI Flash of ZXTres uses 4-byte addresses commands and OpenOCD only handles SPI Flash with 3-byte addresses commands.
 
 To save the "FLASH-ZX3.bin" file in the SPI flash of the Artix7a100t ("bscan_spi_xc7a100t.bit" is for A100 for other models select your FPGA version), use this command line:
 
