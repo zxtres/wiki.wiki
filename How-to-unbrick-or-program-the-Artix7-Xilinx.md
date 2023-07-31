@@ -42,11 +42,11 @@ Install version OpenOCD_0.10.0-11-20190118 from [here](https://github.com/ilg-ar
 
 ### Common in Windows and Linux
 
-Important: Download all necessary files [here](https://github.com/zxtres/Wiki_ZXTres/tree/main/Files/OpenOCD_0.10.0-11) and copy to the bin folder.
+Important: Download all necessary files [here](https://github.com/zxtres/Wiki_ZXTres/tree/main/Files/OpenOCD_0.10.0-11), the [recovery.bit](https://github.com/zxtres/cores/tree/main/recovery) file asociated to your ZXTres version, and copy everything to the bin folder.
 
-To program the "recovery-zx3.bit" bit file with USB-Blaster programmer you need to use the next command line (run in \bin folder):
+To program the "recovery.bit" bit file with **USB-Blaster programmer** you need to use the next command line (run in \bin folder):
 
-```openocd -f altera-usb-blaster.cfg -f xilinx-xc7.cfg -c "init; pld load 0 recovery-zx3.bit; shutdown"```
+```openocd -f altera-usb-blaster.cfg -f xilinx-xc7.cfg -c "init; pld load 0 recovery.bit; shutdown"```
 
 To save the "FLASH-ZX3.bin" file in the SPI flash of the Artix7a100t ("bscan_spi_xc7a100t.bit" is for A100 for other models select your FPGA version), use this command line:
 
@@ -69,10 +69,12 @@ Install OpenFPGALoader program form [here](https://github.com/trabucayre/openFPG
 
 ### Common in Windows and Linux
 
-To program the "recovery-zx3.bit" bit file with USB-Blaster programmer you need to use the next command line:
+Download the [recovery.bit](https://github.com/zxtres/cores/tree/main/recovery) file associated to your ZXTres version and copy it to the OpenFpgaLoader folder.
 
-```openFPGALoader.exe -c usb-blaster recovery-zx3.bit```
+To program the "recovery.bit" bit file with **USB-Blaster programmer** you need to use the next command line:
 
-To program the "recovery-zx3.bit" bit file with FT232 programmer you need to use the next command line:
+```openFPGALoader.exe -c usb-blaster recovery.bit```
+
+To program the "recovery.bit" bit file with **FT232 programmer** you need to use the next command line:
 
 ```openFPGALoader.exe -c ft232 recovery-zx3.bit```
