@@ -80,12 +80,20 @@ Install OpenFPGALoader program form [here](https://github.com/trabucayre/openFPG
 
 ### Common in Windows and Linux
 
+First , we are going to check that the FPGA is recognized. Type:
+
+```openFPGALoader -c usb-blaster --detect``` 
+
+If everything is OK, you should see this capture
+
+<img src="https://github.com/zxtres/wiki/blob/main/pictures/OpenFPGALoader_FPGA_detection.JPG" alt="OpenFPGALoader FPGA detection">
+
 Download the [recovery.bit](https://github.com/zxtres/cores/tree/main/recovery) file associated to your ZXTres version and copy it to the OpenFpgaLoader folder.
 
 To program the "recovery.bit" bit file with **USB-Blaster programmer** you need to use the next command line:
 
-```openFPGALoader.exe -c usb-blaster recovery.bit```
+```openFPGALoader -c usb-blaster recovery.bit```
 
 To program the "recovery.bit" bit file with **FT232 programmer** you need to use the next command line:
 
-```openFPGALoader.exe -c ft232 recovery.bit```
+```openFPGALoader -c ft232 recovery.bit```
