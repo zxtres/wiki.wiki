@@ -79,4 +79,4 @@ To program the "recovery.bit" bit file with **USB-Blaster programmer** you need 
 
 To program the "recovery.bit" bit file with **FT232 programmer** you need to use the next command line:
 
-```openFPGALoader.exe -c ft232 recovery-zx3.bit```
+```openFPGALoader.exe -c ft232 recovery.bit```
