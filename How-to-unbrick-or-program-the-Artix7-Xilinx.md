@@ -58,7 +58,7 @@ To save the "FLASH-ZX3.bin" file in the SPI flash of the Artix7a100t ("bscan_spi
 
 or 
 
-```openocd -f altera-usb-blaster.cfg -f xilinx-xc7.cfg -f jtagspi.cfg -c "init; jtagspi_init 0 bscan_spi_xc7a100t.bit; jtagspi_program tld_test_placa_a100t.bit 0x00000; exit"```
+```openocd -f altera-usb-blaster.cfg -f xilinx-xc7.cfg -f jtagspi.cfg -c "init; jtagspi_init 0 bscan_spi_xc7a100t.bit; jtagspi_program FLASH-ZX3.bin 0x00000; exit"```
 
 --->
 
