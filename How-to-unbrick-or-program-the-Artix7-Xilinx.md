@@ -84,7 +84,7 @@ First , we are going to check that the FPGA is recognized. Type:
 
 ```openFPGALoader -c usb-blaster --detect``` 
 
-If everything is OK, you should see this capture
+If everything is OK, you should see this capture for a Artix7 100 or ZXTres++ 
 
 <img src="https://github.com/zxtres/wiki/blob/main/pictures/OpenFPGALoader_FPGA_detection.JPG" alt="OpenFPGALoader FPGA detection">
 
