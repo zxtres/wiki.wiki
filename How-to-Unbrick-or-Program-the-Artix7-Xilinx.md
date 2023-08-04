@@ -44,9 +44,9 @@ Install version OpenOCD_0.10.0-11-20190118 from [here](https://github.com/ilg-ar
 
 Important: Download all necessary files [here](https://github.com/zxtres/Wiki_ZXTres/tree/main/Files/OpenOCD_0.10.0-11), the [recovery.bit](https://github.com/zxtres/cores/tree/main/recovery) file asociated to your ZXTres version, and copy everything to the bin folder.
 
-To program the "recovery.bit" bit file with **USB-Blaster programmer** you need to use the next command line (run in \bin folder):
+To program the "recovery_a100.bit" bit file in your ZXTres+(X7a100t) with **USB-Blaster programmer** you need to use the next command line (run in \bin folder):
 
-```openocd -f altera-usb-blaster.cfg -f xilinx-xc7.cfg -c "init; pld load 0 recovery.bit; shutdown"```
+```openocd -f altera-usb-blaster.cfg -f xilinx-xc7.cfg -c "init; pld load 0 recovery_a100.bit; shutdown"```
 
 <!---
 
