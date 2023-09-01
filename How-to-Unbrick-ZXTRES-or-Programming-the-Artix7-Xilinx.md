@@ -44,6 +44,8 @@ Install version OpenOCD_0.10.0-11-20190118 from [here](https://github.com/ilg-ar
 
 Important: Download all necessary files [here](https://github.com/zxtres/Wiki_ZXTres/tree/main/Files/OpenOCD_0.10.0-11), the [recovery.bit](https://github.com/zxtres/cores/tree/main/recovery) file asociated to your ZXTres version, and copy everything to the bin folder.
 
+If you are unbricking the ZXTres be sure you have copied the Firmware.ZX3 file in the root of your SD card.
+
 To program the "recovery_a100.bit" bit file in your ZXTres+(X7a100t) with **USB-Blaster programmer** you need to use the next command line (run in \bin folder):
 
 ```openocd -f altera-usb-blaster.cfg -f xilinx-xc7.cfg -c "init; pld load 0 recovery_a100.bit; shutdown"```
@@ -90,6 +92,8 @@ First , we are going to check that the FPGA is recognized. Type:
 If everything is OK, you should see this capture for a Artix7 100 or ZXTres++ 
 
 <img src="https://github.com/zxtres/wiki/blob/main/pictures/OpenFPGALoader_FPGA_detection.JPG" alt="OpenFPGALoader FPGA detection">
+
+If you are unbricking the ZXTres be sure you have copied the Firmware.ZX3 file in the root of your SD card.
 
 Download the [recovery.bit](https://github.com/zxtres/cores/tree/main/recovery) file associated to your ZXTres version and copy it to the OpenFpgaLoader folder.
 
