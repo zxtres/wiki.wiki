@@ -16,4 +16,4 @@ When it finished you will watch:
 
 ![](https://github.com/zxtres/wiki/blob/main/pictures/unbrick_zxtres_Bios3.png)
 
-And it is done. You have saved the Firmware.ZX3 in the SPI Flash
+And it is done. Congratulations !!! You have saved the Firmware.ZX3 in the SPI Flash
