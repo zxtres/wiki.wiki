@@ -65,6 +65,9 @@ or
 
 Note: If you use FT2232H or FT232H programmer replace in the command line "altera-usb-blaster.cfg" with "FT2232H_FT232H.cfg".
 
+After programminmg the FPGA with the recovery bitfile follow to the next page to save the Firmware in the SPI Flash 
+https://github.com/zxtres/wiki/wiki/Unbrick-ZxTres-saving-the-firmware.ZX3-in-the-SPI-Flash
+
 
 ## Use OpenFPGALoader program
 
@@ -97,3 +100,6 @@ To program the "recovery.bit" bit file with **USB-Blaster programmer** you need 
 To program the "recovery.bit" bit file with **FT232 programmer** you need to use the next command line:
 
 ```openFPGALoader -c ft232 recovery.bit```
+
+After programminmg the FPGA with the recovery bitfile follow to the next page to save the Firmware in the SPI Flash 
+https://github.com/zxtres/wiki/wiki/Unbrick-ZxTres-saving-the-firmware.ZX3-in-the-SPI-Flash
