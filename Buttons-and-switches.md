@@ -1,7 +1,3 @@
-# Buttons and switches
-
-
-
 ## Buttons
 
 TODO
@@ -10,4 +6,4 @@ TODO
 
 
 
-![i2s-switch](i2s-switch.png)
+![i2s-switch](images/i2s-switch.png)
