@@ -36,7 +36,7 @@ Unbrick and JTAG
 
   * [How to unbrick ZXTRES or Programming the Artix7 Xilinx](How-to-Unbrick-ZXTRES-or-Programming-the-Artix7-Xilinx)
 
-  * [How to create a backup of your own SPI Flash](https://github.com/zxtres/wiki/wiki/How-to-create-a-backup-of-your-own-SPI-Flash)
+  * [How to Copy the Flash Image FLAS.ZX3 into the SPI Flash Memory](https://github.com/zxtres/wiki/wiki/How-to-Copy-the-Flash-image-FLASH.ZX3-into-the-SPI-Flash-Memory)
 
 Miscelaneous
 ---
