@@ -38,9 +38,11 @@ Unbrick and JTAG
 
   * [Upgrade Flash SPI Memory from SD](https://github.com/zxtres/wiki/wiki/Upgrade-Flash-SPI-Memory-from-SD)
 
+<!---
 * Additional information
 
   * [How to create a backup of your own SPI Flash Memory from ESXDOS](https://github.com/zxtres/wiki/wiki/How-to-create-a-backup-of-your-own-SPI-Flash--Memory-from-ESXDOS)
+--->
 
 Miscelaneous
 ---
