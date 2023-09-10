@@ -40,7 +40,7 @@ Unbrick and JTAG
 
 * Additional information
 
- * [How to create a backup of your own SPI Flash](https://github.com/zxtres/wiki/wiki/How-to-create-a-backup-of-your-own-SPI-Flash)
+  * [How to create a backup of your own SPI Flash](https://github.com/zxtres/wiki/wiki/How-to-create-a-backup-of-your-own-SPI-Flash)
 
 Miscelaneous
 ---
