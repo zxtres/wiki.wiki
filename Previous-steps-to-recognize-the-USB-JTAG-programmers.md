@@ -1,4 +1,4 @@
-## Windows: For USB-Driver, how to install the original USB-Blaster Driver 
+## Windows: For USB-Blaster, how to install the original USB-Blaster Driver
 
 The windows driver is here: --> https://www.terasic.com.tw/wiki/images/3/3d/Usb_blaster_q16.1.zip
 
