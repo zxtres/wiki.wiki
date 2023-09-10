@@ -1,5 +1,7 @@
 # Windows: For USB-Driver, how to install the original USB-Blaster Driver 
 
+The windows driver is here: --> https://www.terasic.com.tw/wiki/images/3/3d/Usb_blaster_q16.1.zip
+
 Follow this instructions to install the Altera USB-Blaster driver in windows:
 
 https://www.terasic.com.tw/wiki/Altera_USB_Blaster_Driver_Installation_Instructions
