@@ -34,8 +34,6 @@ Unbrick and JTAG
 
 * Unbrick procedures
 
-  * [Unbrick ZxTres saving the firmware ZX3 in the SPI Flash](Unbrick-ZxTres-saving-the-firmware.ZX3-in-the-SPI-Flash)
-
   * [How to unbrick ZXTRES or Programming the Artix7 Xilinx](How-to-Unbrick-ZXTRES-or-Programming-the-Artix7-Xilinx)
 
   * [How to create a backup of your own SPI Flash (Firmware)](How-to-create-a-Backup-of-your-own-SPI-Flash-(Firmware))
