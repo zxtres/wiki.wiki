@@ -38,6 +38,10 @@ Unbrick and JTAG
 
   * [How to Copy the Flash Image FLASH.ZX3 into the SPI Flash Memory](https://github.com/zxtres/wiki/wiki/How-to-Copy-the-Flash-image-FLASH.ZX3-into-the-SPI-Flash-Memory)
 
+* Additional information
+
+ * How to create a backup of your own SPI Flash 
+
 Miscelaneous
 ---
 [Buttons and switches](Buttons-and-switches)
