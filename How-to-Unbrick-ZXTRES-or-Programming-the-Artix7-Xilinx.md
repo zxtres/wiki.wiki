@@ -42,7 +42,7 @@ Install version OpenOCD_0.10.0-11-20190118 from [here](https://github.com/ilg-ar
 
 ### Common in Windows and Linux
 
-Important: Download all necessary files [here](https://github.com/zxtres/Wiki_ZXTres/tree/main/Files/OpenOCD_0.10.0-11), the [recovery.bit](https://github.com/zxtres/cores/tree/main/recovery) file asociated to your ZXTres version, and copy everything to the bin folder.
+Important: Download all necessary files [here](https://github.com/zxtres/Wiki_ZXTres/tree/main/Files/OpenOCD_0.10.0-11), the [recovery_aXXX.bit](https://github.com/zxtres/cores/tree/main/recovery) file asociated to your ZXTres version, and copy everything to the bin folder.
 
 If you are unbricking the ZXTres be sure you have copied the SPI Flash image FLASH.ZX3 file in the root of your SD card.
 
@@ -95,7 +95,7 @@ If everything is OK, you should see this capture for a Artix7 100 or ZXTres++
 
 If you are unbricking the ZXTres be sure you have copied the SPI Flash image FLASH.ZX3 file in the root of your SD card.
 
-Download the [recovery.bit](https://github.com/zxtres/cores/tree/main/recovery) file associated to your ZXTres version and copy it to the OpenFpgaLoader folder.
+Download the [recovery_aXXX.bit](https://github.com/zxtres/cores/tree/main/recovery) file associated to your ZXTres version and copy it to the OpenFpgaLoader folder.
 
 To program the "recovery_aXXX.bit" bit file with **USB-Blaster programmer** you need to use the next command line:
 
