@@ -1,4 +1,11 @@
-## Windows :How to install and change the LibUSbK driver (It allows recover the driver easily)
+# Windows: For USB-Driver, how to install the original USB-Blaster Driver 
+
+Follow this instructions to install the Altera USB-Blaster driver in windows:
+
+https://www.terasic.com.tw/wiki/Altera_USB_Blaster_Driver_Installation_Instructions
+
+
+## Windows: How to install and change the LibUSbK driver (It allows recover the driver easily)
 
 I use the utility USB Driver Tool, you can download from https://visualgdb.com/UsbDriverTool/  The last version is here --> https://sysprogs.com/getfile/1372/UsbDriverTool-2.1.exe
 In case you use the FT2232H JTAG programmer, you will see the "USB Serial Converter A" with VID 0403 and VPI 6010. With FT232H is similar and with USB-Blaster you will see "Altera USB Blaster"
