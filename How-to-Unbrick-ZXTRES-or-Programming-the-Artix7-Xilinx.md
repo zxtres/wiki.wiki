@@ -67,7 +67,8 @@ or
 
 Note: If you use FT2232H or FT232H programmer replace in the command line "altera-usb-blaster.cfg" with "FT2232H_FT232H.cfg".
 
-After programming the FPGA with the recovery bitfile follow to the next page to save the total content of your SPI Flash image FLASH.ZX3 in the SPI Flash memory
+After programming the FPGA with the recovery bitfile follow to the next page to save the total content of your SPI Flash image FLASH.ZX3 in the SPI Flash memory -->
+
 https://github.com/zxtres/wiki/wiki/How-to-create-a-backup-of-your-own-SPI-Flash
 
 
@@ -105,5 +106,6 @@ To program the "recovery.bit" bit file with **FT232 programmer** you need to use
 
 ```openFPGALoader -c ft232 recovery.bit```
 
-After programming the FPGA with the recovery bitfile follow to the next page to save the total content of your SPI Flash image FLASH.ZX3 in the SPI Flash memory
+After programming the FPGA with the recovery bitfile follow to the next page to save the total content of your SPI Flash image FLASH.ZX3 in the SPI Flash memory -->
+
 https://github.com/zxtres/wiki/wiki/How-to-create-a-backup-of-your-own-SPI-Flash
