@@ -2,7 +2,7 @@ After launching recovery_aXXX.bit you should see video in the display attached t
 
 You will watch in your display the BIOS screen ( if you use a VGA monitor you need press ScrollLock to switch to 31khz) 
 
-**NOTE:** Be sure that you have copied the FLASH.ZX3 file with image of the SPI Flash into the SD (root folder).
+**NOTE:** Be sure that you have copied the [zxp3-aXXX.zx3](https://github.com/zxtres/cores/blob/main/zxp3/) file with image of the SPI Flash into the SD (root folder).
 
 Select the option "Upgrade Bios for ZX"  and press Enter
 
