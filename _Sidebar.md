@@ -34,7 +34,7 @@ Unbrick and JTAG
 
 * Unbrick procedures
 
-  * [How to unbrick ZXTRES or Programming the Artix7 Xilinx](How-to-Unbrick-ZXTRES-or-Programming-the-Artix7-Xilinx)
+  * [How to unbrick ZXTRES or Programming the Artix7 Xilinx](https://github.com/zxtres/wiki/wiki/How-to-Unbrick-ZXTRES-or-Programming-the-Artix7-Xilinx)
 
   * [How to Copy the Flash Image FLASH.ZX3 into the SPI Flash Memory](https://github.com/zxtres/wiki/wiki/How-to-Copy-the-Flash-image-FLASH.ZX3-into-the-SPI-Flash-Memory)
 
