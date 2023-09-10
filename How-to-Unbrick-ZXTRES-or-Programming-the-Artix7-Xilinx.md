@@ -42,13 +42,13 @@ Install version OpenOCD_0.10.0-11-20190118 from [here](https://github.com/ilg-ar
 
 ### Common in Windows and Linux
 
-Important: Download all necessary files [here](https://github.com/zxtres/Wiki_ZXTres/tree/main/Files/OpenOCD_0.10.0-11), the [recovery_aXXX.bit](https://github.com/zxtres/cores/tree/main/recovery) file asociated to your ZXTres version, and copy everything to the bin folder.
+Important: Download all necessary files [here](https://github.com/zxtres/Wiki_ZXTres/tree/main/Files/OpenOCD_0.10.0-11), the [recovery.bit](https://github.com/zxtres/cores/tree/main/recovery) file asociated to your ZXTres version, and copy everything to the bin folder.
 
 If you are unbricking the ZXTres be sure you have copied the SPI Flash image FLASH.ZX3 file in the root of your SD card.
 
-To program the "recovery_aXXX.bit" bit file in your ZXTres+(X7a100t) with **USB-Blaster programmer** you need to use the next command line (run in \bin folder):
+To program the "recovery.bit" bit file in your model de ZXTres with **USB-Blaster programmer** you need to use the next command line (run in \bin folder):
 
-```openocd -f altera-usb-blaster.cfg -f xilinx-xc7.cfg -c "init; pld load 0 recovery_aXXX.bit; shutdown"```
+```openocd -f altera-usb-blaster.cfg -f xilinx-xc7.cfg -c "init; pld load 0 recovery.bit; shutdown"```
 
 <!---
 
@@ -93,17 +93,17 @@ If everything is OK, you should see this capture for a Artix7 100 or ZXTres++
 
 <img src="https://github.com/zxtres/wiki/blob/main/pictures/OpenFPGALoader_FPGA_detection.JPG" alt="OpenFPGALoader FPGA detection">
 
+Download the [recovery.bit](https://github.com/zxtres/cores/tree/main/recovery) file associated to your ZXTres version and copy it to the OpenFpgaLoader folder.
+
 If you are unbricking the ZXTres be sure you have copied the SPI Flash image FLASH.ZX3 file in the root of your SD card.
 
-Download the [recovery_aXXX.bit](https://github.com/zxtres/cores/tree/main/recovery) file associated to your ZXTres version and copy it to the OpenFpgaLoader folder.
+To program the "recovery.bit" bit file with **USB-Blaster programmer** you need to use the next command line:
 
-To program the "recovery_aXXX.bit" bit file with **USB-Blaster programmer** you need to use the next command line:
-
-```openFPGALoader -c usb-blaster recovery_aXXX.bit```
+```openFPGALoader -c usb-blaster recovery.bit```
 
 To program the "recovery.bit" bit file with **FT232 programmer** you need to use the next command line:
 
-```openFPGALoader -c ft232 recovery_aXXX.bit```
+```openFPGALoader -c ft232 recovery.bit```
 
 After programming the FPGA with the recovery bitfile follow to the next page to upgrade the SPI Flash Memory with the image FLASH.ZX3 from SD-->
 https://github.com/zxtres/wiki/wiki/Upgrade-Flash-SPI-Memory-from-SD
