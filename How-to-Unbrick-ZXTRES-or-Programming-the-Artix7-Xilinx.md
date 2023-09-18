@@ -42,7 +42,7 @@ Install version OpenOCD_0.10.0-11-20190118 from [here](https://github.com/ilg-ar
 
 ### Common in Windows and Linux
 
-Important: Download all necessary files [here](https://github.com/zxtres/Wiki_ZXTres/tree/main/Files/OpenOCD_0.10.0-11), the [recovery.bit](https://github.com/zxtres/cores/tree/main/recovery) file asociated to your ZXTres version, and copy everything to the bin folder.
+Important: Download all necessary files [here](https://github.com/zxtres/Wiki_ZXTres/tree/main/Files/OpenOCD_0.10.0-11), decompress the [recovery.bit](https://github.com/zxtres/cores/tree/main/recovery) file associated to your ZXTres version, and copy everything to the bin folder.
 
 If you are unbricking the ZXTres be sure you have copied the SPI Flash image FLASH.ZX3 file in the root of your SD card.
 
@@ -93,7 +93,7 @@ If everything is OK, you should see this capture for a Artix7 100 or ZXTres+
 
 <img src="https://github.com/zxtres/wiki/blob/main/pictures/OpenFPGALoader_FPGA_detection.JPG" alt="OpenFPGALoader FPGA detection">
 
-Download the [recovery.bit](https://github.com/zxtres/cores/tree/main/recovery) file associated to your ZXTres version and copy it to the OpenFpgaLoader folder.
+Download the [recovery.bit](https://github.com/zxtres/cores/tree/main/recovery) file associated to your ZXTres version decompress it and copy it to the OpenFpgaLoader folder.
 
 If you are unbricking the ZXTres be sure you have copied the SPI Flash image FLASH.ZX3 file in the root of your SD card.
 
