@@ -1,7 +1,10 @@
 ## ZXTRES Wiki
 User Manual
 ---
-* [Download manual](https://github.com/zxdos/zxuno/tree/zxtres_manual/doc)
+
+* [Online (Spanish)](https://zxtres.github.io/wiki/manual_es.html#_introducción)
+* [Online (English)](https://zxtres.github.io/wiki/manual_en.html#_introduction)
+* [Download](https://github.com/zxdos/zxuno/tree/zxtres_manual/doc)
 
 Add-Ons
 ---
